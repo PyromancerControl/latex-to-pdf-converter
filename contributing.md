@@ -113,7 +113,7 @@ From research papers and theses to résumés and books, this converter handles t
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-008080?style=for-the-badge&logo=latex&logoColor=white&labelColor=134E4A)](https://share.google/GqN0FAxdGB54FvA15)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-008080?style=for-the-badge&logo=latex&logoColor=white&labelColor=134E4A)](https://share.google/a2ApsDuRLu0DmqLzO)
 
 </div>
 
@@ -129,7 +129,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/GqN0FAxdGB54FvA15)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/a2ApsDuRLu0DmqLzO)
 
 <br>
 
@@ -185,7 +185,7 @@ lualatex --version
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F43F5E?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=9F1239)](https://share.google/GqN0FAxdGB54FvA15)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F43F5E?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=9F1239)](https://share.google/a2ApsDuRLu0DmqLzO)
 
 </div>
 
@@ -523,7 +523,7 @@ Yes — TeXstudio and VSCode extensions.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-EA580C?style=for-the-badge&logo=latex&logoColor=white&labelColor=7C2D12)](https://share.google/GqN0FAxdGB54FvA15)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-EA580C?style=for-the-badge&logo=latex&logoColor=white&labelColor=7C2D12)](https://share.google/a2ApsDuRLu0DmqLzO)
 
 **⭐ Star this repository if it helped! ⭐**
 
